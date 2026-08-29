@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sfiso Manana | Cross-Country &amp; Track Athlete</title>
+<meta name="description" content="Sfiso Manana — cross-country and track athlete, RCL Chairperson for Sports.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0a0a0b;
+    --panel:#131315;
+    --fire1:#ff4d2e;
+    --fire2:#ffb020;
+    --bone:#f2ede4;
+    --bone-dim:#b9b3a8;
+    --line:rgba(242,237,228,0.12);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--ink); color:var(--bone); font-family:'Inter', sans-serif;
+    overflow-x:hidden;
+  }
+  a{color:inherit; text-decoration:none;}
+  h1,h2,h3{font-family:'Bebas Neue', 'Inter', sans-serif; letter-spacing:0.01em; font-weight:400;}
+  .wrap{max-width:1160px; margin:0 auto; padding:0 6vw;}
+  .eyebrow{
+    font-size:0.75rem; letter-spacing:0.28em; text-transform:uppercase; font-weight:700;
+    background:linear-gradient(90deg,var(--fire1),var(--fire2)); -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:50;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:1.5rem 6vw; backdrop-filter:blur(6px);
+    background:linear-gradient(180deg, rgba(10,10,11,0.85), transparent);
+  }
+  .logo{ font-family:'Bebas Neue',sans-serif; font-size:1.5rem; letter-spacing:0.03em; }
+  .logo span{ background:linear-gradient(90deg,var(--fire1),var(--fire2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  nav a{ font-size:0.8rem; letter-spacing:0.08em; text-transform:uppercase; margin-left:2.2rem; display:none; font-weight:600; }
+  @media(min-width:800px){ nav a{display:inline;} }
+  nav a:hover{ color:var(--fire2); }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative; min-height:100svh; display:flex; flex-direction:column; justify-content:center;
+    padding:8rem 6vw 4rem;
+    background:
+      radial-gradient(ellipse 65% 55% at 78% 15%, rgba(255,77,46,0.25), transparent 60%),
+      radial-gradient(ellipse 55% 45% at 10% 90%, rgba(255,176,32,0.12), transparent 60%),
+      linear-gradient(100deg, rgba(10,10,11,0.94) 30%, rgba(10,10,11,0.55) 75%),
+      url('assets_sfiso/running-2.jpg');
+    background-size:cover; background-position:center 30%;
+    overflow:hidden;
+  }
+  .hero-stripes{
+    position:absolute; inset:0; opacity:0.05; pointer-events:none;
+    background:repeating-linear-gradient(115deg, var(--bone) 0 2px, transparent 2px 60px);
+  }
+  .hero h1{
+    font-size:clamp(3.2rem, 10vw, 7.8rem); line-height:0.92; position:relative;
+  }
+  .hero h1 .fire{ background:linear-gradient(90deg,var(--fire1),var(--fire2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .hero-tagline{
+    margin-top:1.4rem; font-size:1.05rem; letter-spacing:0.05em; color:var(--bone-dim); max-width:44ch; line-height:1.6;
+  }
+  .hero-cta{ margin-top:2.6rem; display:flex; flex-wrap:wrap; gap:1rem; }
+  .btn{
+    padding:0.95rem 1.9rem; font-size:0.8rem; letter-spacing:0.1em; text-transform:uppercase; font-weight:700;
+    border-radius:2px; transition:all 0.25s ease; border:1px solid transparent;
+  }
+  .btn-fire{ background:linear-gradient(90deg,var(--fire1),var(--fire2)); color:#0a0a0b; }
+  .btn-fire:hover{ filter:brightness(1.1); transform:translateY(-2px); }
+  .btn-ghost{ border-color:var(--line); color:var(--bone); }
+  .btn-ghost:hover{ border-color:var(--fire2); color:var(--fire2); }
+
+  .hero-stats{
+    margin-top:4rem; display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; max-width:640px;
+    border-top:1px solid var(--line); padding-top:2rem;
+  }
+  .stat-num{ font-family:'Bebas Neue',sans-serif; font-size:2.6rem; color:var(--fire2); line-height:1; }
+  .stat-label{ font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--bone-dim); margin-top:0.4rem; }
+
+  /* ---------- SECTION SHARED ---------- */
+  section{ padding:6.5rem 0; }
+  .section-head{ max-width:38ch; margin-bottom:3rem; }
+  .section-head h2{ font-size:clamp(2.2rem,5vw,3.4rem); margin-top:0.5rem; }
+  .section-head p{ margin-top:1rem; color:var(--bone-dim); line-height:1.65; }
+
+  /* ---------- ABOUT ---------- */
+  .about{ border-top:1px solid var(--line); }
+  .about-grid{ display:grid; grid-template-columns:1fr; gap:3rem; }
+  @media(min-width:820px){ .about-grid{ grid-template-columns:0.9fr 1.1fr; gap:5rem; align-items:start; } }
+  .about-photo{
+    aspect-ratio:4/5; border-radius:4px;
+    background:linear-gradient(160deg, #1c1c1f, #0d0d0e);
+    border:1px solid var(--line); position:relative; overflow:hidden;
+  }
+  .about-photo img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .about-body p{ color:var(--bone-dim); line-height:1.8; font-size:1rem; }
+  .about-body p + p{ margin-top:1.1rem; }
+  .pull-quote{
+    margin:2rem 0; padding-left:1.4rem; border-left:3px solid var(--fire1);
+    font-family:'Bebas Neue',sans-serif; font-size:1.6rem; line-height:1.3; color:var(--bone);
+  }
+
+  /* ---------- JOURNEY / TIMELINE ---------- */
+  .journey{ background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .timeline{ display:flex; flex-direction:column; gap:0; }
+  .t-item{
+    display:grid; grid-template-columns:110px 1fr; gap:2rem; padding:2rem 0; border-bottom:1px solid var(--line);
+  }
+  .t-item:last-child{ border-bottom:none; }
+  .t-year{ font-family:'Bebas Neue',sans-serif; font-size:1.8rem; color:var(--fire2); }
+  .t-title{ font-size:1.15rem; font-weight:700; margin-bottom:0.4rem; }
+  .t-desc{ color:var(--bone-dim); font-size:0.95rem; line-height:1.6; max-width:60ch; }
+  .t-photo{ margin-top:1rem; width:100%; max-width:420px; border-radius:4px; overflow:hidden; border:1px solid var(--line); }
+  .t-photo img{ width:100%; display:block; }
+
+  /* ---------- SPEAKING ---------- */
+  .speak-grid{ display:grid; grid-template-columns:1fr; gap:1.5px; background:var(--line); border:1px solid var(--line); }
+  @media(min-width:760px){ .speak-grid{ grid-template-columns:repeat(3,1fr); } }
+  .speak-card{ background:var(--ink); padding:2.4rem 2rem; }
+  .speak-card .num{ font-family:'Bebas Neue',sans-serif; font-size:1.1rem; color:var(--fire1); margin-bottom:1rem; }
+  .speak-card h3{ font-size:1.4rem; margin-bottom:0.8rem; }
+  .speak-card p{ color:var(--bone-dim); font-size:0.92rem; line-height:1.65; }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testi{ border-top:1px solid var(--line); }
+  .testi-grid{ display:grid; grid-template-columns:1fr; gap:2rem; }
+  @media(min-width:800px){ .testi-grid{ grid-template-columns:repeat(2,1fr); } }
+  .testi-card{ border:1px solid var(--line); padding:2.2rem; border-radius:4px; }
+  .testi-card p.quote{ font-family:'Bebas Neue',sans-serif; font-size:1.3rem; line-height:1.4; margin-bottom:1.4rem; }
+  .testi-who{ font-size:0.82rem; color:var(--bone-dim); letter-spacing:0.05em; }
+  .testi-who strong{ color:var(--bone); }
+
+  /* ---------- CONTACT / CTA ---------- */
+  .cta{
+    text-align:center; padding:7rem 6vw; border-top:1px solid var(--line);
+    background:radial-gradient(ellipse 60% 80% at 50% 100%, rgba(255,77,46,0.12), transparent 70%);
+  }
+  .cta h2{ font-size:clamp(2.4rem,6vw,4rem); max-width:20ch; margin:0.6rem auto 2rem; }
+  .cta .hero-cta{ justify-content:center; }
+  .social-row{ margin-top:2.5rem; display:flex; gap:1.6rem; justify-content:center; }
+  .social-row a{ font-size:0.78rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--bone-dim); }
+  .social-row a:hover{ color:var(--fire2); }
+
+  footer{
+    padding:2.2rem 6vw; display:flex; flex-wrap:wrap; gap:1rem; justify-content:space-between; align-items:center;
+    border-top:1px solid var(--line); font-size:0.78rem; color:var(--bone-dim);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Sfiso <span>Manana</span></div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#journey">Journey</a>
+    <a href="#speaking">Speaking</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-stripes"></div>
+  <div class="wrap" style="position:relative;">
+    <div class="eyebrow">Cross-Country &amp; Track Athlete &middot; Student Leader</div>
+    <h1>Sfiso<br><span class="fire">Manana</span></h1>
+    <p class="hero-tagline">RCL Chairperson for Sports and a competitive cross-country runner — every early-morning session on the track is training for more than just the next race.</p>
+    <div class="hero-cta">
+      <a class="btn btn-fire" href="#contact">Book Sfiso to Speak</a>
+      <a class="btn btn-ghost" href="#journey">See The Journey</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-num" style="font-size:1.5rem;">Sports</div><div class="stat-label">RCL Chairperson</div></div>
+      <div><div class="stat-num" style="font-size:1.5rem;">XC</div><div class="stat-label">Cross Country</div></div>
+      <div><div class="stat-num" style="font-size:1.5rem;">Matric</div><div class="stat-label">Class Status</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo"><img src="assets_sfiso/casual.jpg" alt="Sfiso Manana"></div>
+    <div>
+      <div class="section-head" style="margin-bottom:1.5rem;">
+        <div class="eyebrow">The Story</div>
+        <h2>Built on early mornings.</h2>
+      </div>
+      <div class="about-body">
+        <p>Sfiso Manana is a matric student, competitive cross-country and track runner, and his school's RCL Chairperson for Sports — a role that puts him at the center of organising and inspiring sport across his entire school, not just running his own races.</p>
+        <p>[Placeholder — add more detail here] His training grounds a local stadium track, where early starts and repeat sessions build the discipline he brings to both racing and school leadership. [Add specific race results, provincial selections, or personal bests once available.]</p>
+      </div>
+      <div class="pull-quote">"Discipline is the quiet decision to keep going after the crowd stops watching."</div>
+    </div>
+  </div>
+</section>
+
+<section class="journey" id="journey">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">The Journey</div>
+      <h2>Milestones along the way</h2>
+    </div>
+    <div class="timeline">
+      <div class="t-item">
+        <div class="t-year">XC</div>
+        <div>
+          <div class="t-title">On the blazer, in the badges</div>
+          <div class="t-desc">Cross-country and athletics honours earned and stitched onto the school blazer — proof of seasons of racing, not just one good day. [Placeholder — add the actual titles/years these badges represent.]</div>
+          <div class="t-photo"><img src="assets_sfiso/blazer-badges.jpg" alt="Matric blazer with cross-country and athletics badges"></div>
+        </div>
+      </div>
+      <div class="t-item">
+        <div class="t-year">RCL</div>
+        <div>
+          <div class="t-title">Chairperson for Sports</div>
+          <div class="t-desc">Elected to the RCL (Representative Council of Learners) as Sports Chairperson — organising and representing sport for the whole school, on top of his own training load.</div>
+          <div class="t-photo"><img src="assets_sfiso/badge-scarf.jpg" alt="RCL Chairperson Sports badge"></div>
+        </div>
+      </div>
+      <div class="t-item">
+        <div class="t-year">Track</div>
+        <div>
+          <div class="t-title">Where the work happens</div>
+          <div class="t-desc">Repeats on the local stadium track — the unglamorous sessions that don't make it into race photos but decide race day.</div>
+          <div class="t-photo"><img src="assets_sfiso/running-1.jpg" alt="Sfiso training on the stadium track"></div>
+        </div>
+      </div>
+      <div class="t-item">
+        <div class="t-year">Today</div>
+        <div>
+          <div class="t-title">Matric year, still running</div>
+          <div class="t-desc">Balancing his final year of school with training and student leadership. [Placeholder — add what's next: further studies, athletics ambitions, speaking goals.]</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="speaking" id="speaking">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What Sfiso Brings</div>
+      <h2>Talks built for real rooms</h2>
+      <p>[Placeholder] Aimed at schools, sports teams, and youth audiences — grounded in what balancing competitive running, academics, and student leadership actually takes.</p>
+    </div>
+  </div>
+  <div class="speak-grid">
+    <div class="speak-card">
+      <div class="num">01</div>
+      <h3>Resilience &amp; Discipline</h3>
+      <p>[Placeholder] How to keep showing up when motivation runs out — the mindset behind consistent training and consistent life.</p>
+    </div>
+    <div class="speak-card">
+      <div class="num">02</div>
+      <h3>From Setback to Comeback</h3>
+      <p>[Placeholder] A first-hand account of injury, failure, or rejection — and the exact steps taken to return stronger.</p>
+    </div>
+    <div class="speak-card">
+      <div class="num">03</div>
+      <h3>Goal-Setting Like an Athlete</h3>
+      <p>[Placeholder] Practical frameworks borrowed from elite training — for students, teams, and professionals alike.</p>
+    </div>
+  </div>
+</section>
+
+<section class="testi" id="testimonials">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">In Their Words</div>
+      <h2>What audiences say</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <p class="quote">"[Placeholder] Sfiso had our entire team on their feet — the most honest talk on discipline we've ever had."</p>
+        <div class="testi-who"><strong>[Name]</strong> &middot; [School / Organisation]</div>
+      </div>
+      <div class="testi-card">
+        <p class="quote">"[Placeholder] Our students are still talking about his story weeks later. Exactly the message they needed."</p>
+        <div class="testi-who"><strong>[Name]</strong> &middot; [School / Organisation]</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="eyebrow">Get In Touch</div>
+  <h2>Bring Sfiso's story to your team, school, or stage.</h2>
+  <div class="hero-cta">
+    <a class="btn btn-fire" href="mailto:booking@example.com">booking@example.com</a>
+    <a class="btn btn-ghost" href="tel:0606829777">060 682 9777</a>
+  </div>
+  <div class="social-row">
+    <a href="#">Instagram</a>
+    <a href="#">Facebook</a>
+    <a href="#">TikTok</a>
+    <a href="#">LinkedIn</a>
+  </div>
+</section>
+
+<footer>
+  <div>&copy; <span id="year"></span> Sfiso Manana &mdash; Motivational Athlete &amp; Speaker</div>
+  <div>South Africa</div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
